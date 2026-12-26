@@ -49,6 +49,8 @@ app.UseStatusCodePages(context =>
     return response.WriteAsJsonAsync(new ErrorResponse(response.StatusCode, message));
 });
 
+app.UseDefaultFiles();
+app.UseStaticFiles();
 app.UseSwagger();
 app.UseSwaggerUI();
 app.MapControllers();
